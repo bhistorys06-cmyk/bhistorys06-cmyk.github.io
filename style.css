@@ -1,0 +1,15 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Pacifico&display=swap');
+
+body  {
+  font-family: "Pacifico", cursive;
+}
+.contenedor {
+  display: grid;
+  place-items: center;
+}
+.img {
+    display: block;
+    margin: 0 auto ;
+    width: 300px;
+    }
